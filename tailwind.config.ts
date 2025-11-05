@@ -101,6 +101,16 @@ export default {
         "accordion-down": "accordion-down 0.2s ease-out",
         "accordion-up": "accordion-up 0.2s ease-out",
       },
+      backgroundImage: {
+        'gradient-radial': 'radial-gradient(var(--tw-gradient-stops))',
+        'player-gradient': 'linear-gradient(135deg, hsl(var(--player-gradient-start)), hsl(var(--player-gradient-middle)), hsl(var(--player-gradient-end)))',
+        'organizer-gradient': 'linear-gradient(135deg, hsl(var(--organizer-gradient-start)), hsl(var(--organizer-gradient-middle)), hsl(var(--organizer-gradient-end)))',
+        'success-gradient': 'linear-gradient(135deg, hsl(var(--success-gradient-start)), hsl(var(--success-gradient-end)))',
+        'warning-gradient': 'linear-gradient(135deg, hsl(var(--warning-gradient-start)), hsl(var(--warning-gradient-end)))',
+      },
+      backdropBlur: {
+        xs: '2px',
+      },
     },
   },
   plugins: [require("tailwindcss-animate"), require("@tailwindcss/typography")],
