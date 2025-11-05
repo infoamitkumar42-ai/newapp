@@ -1,0 +1,58 @@
+Build a full-stack eSports Arena platform called "eSports Arena" with Player and Organizer dashboards. Use Node.js/Express for backend, React for frontend, and Supabase for database. Host and deploy on Replit.
+
+LANDING PAGE:
+- Dark theme, glassmorphism effect
+- Two side-by-side hero cards:
+  1. LEFT CARD ("Join as Player"):
+     - Blue gradient accent
+     - Subtitle: "Register, join tournaments, track leaderboards, and win rewards"
+     - Features: ⚡ Instant match-ready, 📊 Track progress, 🏆 Win rewards
+     - Social proof: "Join 50k+ players" badge with avatar stack
+     - "Sign In Now" glassmorphic button, hover arrow animation
+     - Quick login options: 3 glass buttons (Google 🌐, Phone 📱, Discord ◆)
+  2. RIGHT CARD ("Host Tournament"):
+     - Orange gradient accent
+     - Subtitle: "Create & manage brackets, entries, prizes and live standings"
+     - Features: 🛡️ Secure tools, 👥 Manage brackets, ⭐ Launch in minutes
+     - "5000+ tournaments hosted" badge
+     - "Launch Event" glassmorphic button
+     - Same login options
+- "Why eSports Arena?" section with 6 feature cards: Real-time Brackets, Automated Scoring, Prize Distribution, Live Leaderboards, Team Management, Multi-game Support
+
+AUTHENTICATION:
+- JWT auth with Google OAuth, Phone OTP, Discord OAuth, email/password login
+- Forgot password flow, sign up/sign in toggle, password strength indicator, two-factor authentication option, terms & privacy checkbox
+
+PLAYER DASHBOARD:
+- Sidebar navigation with pages:
+  1. HOME: Welcome message, quick stats (Tournaments Joined, Wins, Earnings, Rank), upcoming tournaments cards with "Join Now" buttons, recent match history, activity feed
+  2. BROWSE TOURNAMENTS: Filters (game type, entry fee, prize pool, status), search bar, tournament cards grid
+  3. MY TOURNAMENTS: Tabs (Active/Upcoming/Completed), list with tournament details, status, next match, "View Bracket" and "Check-in" buttons
+  4. LIVE BRACKET: Visual tournament tree, match cards, zoom controls, mobile-responsive
+  5. LEADERBOARDS: Global rankings, filter by game, showing rank/player/wins/win rate/earnings, search and pagination
+  6. PROFILE: Player stats, edit profile (avatar/username/bio/socials), gaming profiles (Steam/Xbox/PSN), tournament history, achievement badges
+  7. WALLET: Balance, transaction history, withdrawal options (Bank/UPI/PayPal), deposit for entry fees
+
+ORGANIZER DASHBOARD:
+- Same layout with organizer pages:
+  1. HOME: Stats (Tournaments Created, Active, Participants, Revenue), quick actions, recent tournaments
+  2. CREATE TOURNAMENT: Multi-step form (Basic Info, Schedule, Rules, Branding, Review & Publish)
+  3. MY TOURNAMENTS: Tabs (Draft/Upcoming/Live/Completed), cards with edit/view/manage/cancel/clone buttons
+  4. TOURNAMENT MANAGEMENT: Tabs (Overview, Bracket, Participants, Messages, Settings)
+  5. PAYOUTS: Pending list, process payouts, transaction history, revenue report
+  6. ANALYTICS: Performance metrics, demographics, revenue charts, popular games
+
+DATABASE:
+- Use Supabase with tables: users, tournaments, participants, matches, transactions, notifications
+
+FEATURES:
+- Automatic bracket generation, auto-seeding, check-in system, dispute resolution, automatic prize distribution, email/SMS notifications, payment integration (Stripe/Razorpay), real-time WebSocket updates, admin panel, reporting, tournament templates, spectator mode, achievement badges, referral rewards, responsive mobile-first design, blue accents for players, orange for organizers, glassmorphism effects, hover animations, loading states, skeletons, toast notifications
+
+API ENDPOINTS:
+- Auth, Tournaments, Player, Organizer, Users, Wallet, Notifications
+
+DEPLOYMENT:
+- Use Replit's built-in hosting, database, and auth integration. One-click deploy, version control, and shareable link.
+
+README:
+- Include setup instructions, Replit deployment steps, and feature list.
